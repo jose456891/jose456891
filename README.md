@@ -8,11 +8,11 @@ My background combines a B.S. in Biology, a TripleTen Data Science certificate, 
 
 ### SEC Intelligence
 
-An operational Python, Flask and MariaDB analytics platform for public SEC disclosures, with source-linked AI classifications and validation controls. Its December 2026 recovery rebuilt 18.9 million filing metadata records while preserving application state and cited evidence.
+An operational Python, Flask and MariaDB analytics platform for SEC disclosures, combining data ingestion, document processing, source-linked AI classifications and validation controls. The application, database and workers run on IONOS, with a separate self-hosted GPU inference service.
 
-**[Source project](https://github.com/jose456891/sec-intelligence-ai-pipeline) · [Technical white paper](https://sec.lionpridefinancial.com/engineering) · [Interactive demo](https://sec.lionpridefinancial.com/demo)**
+**[Explore the platform](https://sec.lionpridefinancial.com) · [Technical white paper](https://sec.lionpridefinancial.com/engineering) · [Interactive demo](https://sec.lionpridefinancial.com/demo)**
 
-The repository includes runnable examples, tests, controlled retrieval, quotation checks and retry states. The live demo replays retained SEC classifications through the deployed validator.
+Research data is free to browse after a bot check. The public demo replays 12 saved SEC classifications through quotation and consistency checks without accepting new AI prompts. The source repository is private; a [nonexclusive source-code license](https://sec.lionpridefinancial.com/project) is available for a one-time $3,000 per buyer.
 
 ## Technical focus
 
